@@ -14,7 +14,7 @@ const GameCard = ({
                 {/* In Api there was no Image kept alt image */}
                 {/* <img src="" alt="Game image" /> */}
             </div>
-            <div className="flex-1 min-w-0 sm:p-6 w-full">
+            <div className="flex-1 min-w-0 p-5 sm:p-6 w-full">
                 <h2 className="text-base sm:text-lg font-semibold leading-tight mb-1">
                     {title}
                 </h2>
@@ -48,3 +48,4 @@ const GameCard = ({
 };
 
 export default GameCard;
+
